@@ -1,0 +1,33 @@
+{
+  "name": "Tandim",
+  "version": "1.5.6",
+  "released": "2026-12-19",
+  "page": "https://tandim.app/",
+  "notes": {
+    "en": "Tandim now updates itself: no uninstalling, and your settings stay.",
+    "fr": "Tandim se met maintenant à jour tout seul : rien à désinstaller, et vos réglages restent.",
+    "ar": "أصبح Tandim يحدّث نفسه بنفسه: دون إلغاء التثبيت، وتبقى إعداداتك كما هي."
+  },
+  "files": {
+    "win-x64-setup": {
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.6/Tandim-v1.5.6-win-x64-setup.zip",
+      "sha256": "ca615e4fc04d4c48ee1931dbabb094f43e9b5c23fcf593ea58b6debadda8d323",
+      "bytes": 119830533
+    },
+    "win-x64-portable": {
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.6/Tandim-v1.5.6-win-x64-portable.zip",
+      "sha256": "593a4dc89e8326ecb044eaf5f2e380a17feed88fcd1e99ff69e47442c1a7982d",
+      "bytes": 164088163
+    },
+    "mac-arm64": {
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.6/Tandim-v1.5.6-mac-arm64.zip",
+      "sha256": "9df810238f9a1fda7e202e65ef55a2d784e23e25d5492e18ef18aa219d7be231",
+      "bytes": 125885049
+    },
+    "mac-x64": {
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.6/Tandim-v1.5.6-mac-x64.zip",
+      "sha256": "2a350a870327f1a961f79fda5fe1cf1ac1cb8c6bb1bc3365bca9b8aeaa1a0920",
+      "bytes": 133006709
+    }
+  }
+}
