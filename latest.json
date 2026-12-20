@@ -1,38 +1,38 @@
 {
   "name": "Tandim",
-  "version": "1.5.10",
+  "version": "1.5.11",
   "released": "2026-12-20",
   "page": "https://tandim.app/",
   "headline": {
-    "en": "Miro talks while its bubble shows",
-    "fr": "Miro parle pendant que sa bulle s’affiche",
-    "ar": "Miro يتكلم وفقاعته ظاهرة"
+    "en": "Miro lets you finish talking",
+    "fr": "Miro vous laisse finir de parler",
+    "ar": "Miro يتركك تكمل كلامك"
   },
   "notes": {
-    "en": "Miro’s mouth now moves while its speech bubble shows, for about as long as the words take to read, and it follows the voice when Miro speaks out loud. Also from 1.5.9: it thinks out loud, nods after small jobs and keeps the cheer for real wins.",
-    "fr": "La bouche de Miro bouge maintenant pendant que sa bulle s’affiche, le temps de lire les mots, et suit la voix quand Miro parle à voix haute. Et depuis la 1.5.9 : il réfléchit à voix haute, fait oui de la tête après une petite tâche et garde le saut de joie pour les vraies réussites.",
-    "ar": "أصبح فم Miro يتحرك وفقاعة كلامه ظاهرة، بقدر الوقت اللازم لقراءة الكلمات، ويتبع الصوت عندما يتكلم بصوت مسموع. ومنذ 1.5.9: يفكر بصوت مسموع، ويومئ برأسه بعد المهام الصغيرة، ويحتفظ بالقفزة الاحتفالية للإنجازات الحقيقية."
+    "en": "Miro no longer cuts you off: a short pause to think no longer ends a request. It waits for the pause you chose in Settings, and long requests are kept whole. Its mouth now moves only while you hear its voice, never for words only shown. While it thinks it puts a hand to its chin, mouth closed. And it moves in step with the work: the tap shows the moment it clicks, with no jumps, and no flying pose while it stands still.",
+    "fr": "Miro ne vous coupe plus la parole : une courte pause pour réfléchir ne termine plus la demande. Il attend la pause choisie dans les Réglages, et les longues demandes sont gardées en entier. Sa bouche ne bouge plus que lorsque vous entendez sa voix, jamais pour des mots seulement affichés. Quand il réfléchit, il pose une main sous le menton, bouche fermée. Et il bouge au rythme du travail : le clic se voit au moment où il clique, sans saut, et sans pose de vol quand il ne bouge pas.",
+    "ar": "لم يعد Miro يقاطعك: التوقف القصير للتفكير لم يعد ينهي الطلب. ينتظر مدة التوقف التي اخترتها في الإعدادات، وتُحفظ الطلبات الطويلة كاملة. صار فمه يتحرك فقط وأنت تسمع صوته، وليس للكلمات المعروضة فقط. وعندما يفكر يضع يده تحت ذقنه وفمه مغلق. ويتحرك بتناغم مع العمل: تظهر النقرة لحظة النقر، دون قفزات، ودون وضعية الطيران وهو واقف."
   },
   "files": {
     "win-x64-setup": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.10/Tandim-v1.5.10-win-x64-setup.zip",
-      "sha256": "de4c5608bbb276f9b1658b54c483fd64d58ff2bd0c1a3d1842021c1bdb2b1fd2",
-      "bytes": 174678160
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.11/Tandim-v1.5.11-win-x64-setup.zip",
+      "sha256": "8559b31bb0bd78b64256cd78c0bdcecea23a93764102ee591e6ff99b1f2cd104",
+      "bytes": 174627704
     },
     "win-x64-portable": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.10/Tandim-v1.5.10-win-x64-portable.zip",
-      "sha256": "ba469b70c21cac03e1f6deff3648f0f5e3a224e1c7a324b4c97da4271404fe0a",
-      "bytes": 220769850
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.11/Tandim-v1.5.11-win-x64-portable.zip",
+      "sha256": "da01d0c61a9415a8a0948f0fd8dbed4cb09b1d517c7e6869602c5ee2f0fd926c",
+      "bytes": 220771088
     },
     "mac-arm64": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.10/Tandim-v1.5.10-mac-arm64.zip",
-      "sha256": "70005e35aaf22609e7f0cb7482d20965bb6c04d87898c646d85bd66d15f6ed04",
-      "bytes": 182566922
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.11/Tandim-v1.5.11-mac-arm64.zip",
+      "sha256": "dfee1f453e375b7b8b2e6a947793e37df3e85f71da44a4653798f18fbfafbbb1",
+      "bytes": 182567903
     },
     "mac-x64": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.10/Tandim-v1.5.10-mac-x64.zip",
-      "sha256": "fcd9df161799aeac0dff75e5bb8f0930ae5b352d0f90b64a23ee125924d608e3",
-      "bytes": 189688559
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.11/Tandim-v1.5.11-mac-x64.zip",
+      "sha256": "34045585ca5c8531dc130067d1f7c4d3e74835b4f1b898f1e29bf544bb026641",
+      "bytes": 189689539
     }
   }
 }
