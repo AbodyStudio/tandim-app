@@ -1,38 +1,38 @@
 {
   "name": "Tandim",
-  "version": "1.5.7",
+  "version": "1.5.8",
   "released": "2026-12-20",
   "page": "https://tandim.app/",
   "headline": {
-    "en": "Miro hears you fast and talks back",
-    "fr": "Miro vous entend vite et vous répond",
-    "ar": "Miro يسمعك بسرعة ويردّ عليك"
+    "en": "Miro works where you can see it and keeps listening",
+    "fr": "Miro travaille sous vos yeux et reste à l’écoute",
+    "ar": "Miro يعمل أمام عينيك ويبقى يسمعك"
   },
   "notes": {
-    "en": "Miro understands you in about a second, hears \"Hi Miro\" the first time and says short answers out loud. The speech model now comes with Tandim.",
-    "fr": "Miro vous comprend en une seconde environ, entend « Hi Miro » du premier coup et dit ses réponses courtes à voix haute. Le modèle de parole est maintenant inclus dans Tandim.",
-    "ar": "يفهمك Miro في ثانية تقريبًا، ويسمع «Hi Miro» من أول مرة، ويقول الإجابات القصيرة بصوت مسموع. نموذج الكلام أصبح مدمجًا في Tandim."
+    "en": "Miro opens apps from the taskbar or Dock and types web searches in your browser where you can see it. After \"Hi Miro\" it keeps listening for your next request, you can answer its questions out loud (\"yes, always allow Spotify\"), and its question cards no longer freeze.",
+    "fr": "Miro ouvre les apps depuis la barre des tâches ou le Dock et tape vos recherches dans votre navigateur, sous vos yeux. Après « Hi Miro », il reste à l’écoute de la demande suivante, vous pouvez répondre à ses questions à voix haute (« oui, toujours autoriser Spotify ») et ses cartes de question ne se figent plus.",
+    "ar": "يفتح Miro التطبيقات من شريط المهام أو Dock ويكتب عمليات البحث في متصفحك أمام عينيك. بعد «Hi Miro» يبقى يسمع طلبك التالي، ويمكنك الرد على أسئلته بصوتك («نعم، اسمح دائمًا لـ Spotify»)، ولم تعد بطاقات الأسئلة تتجمّد."
   },
   "files": {
     "win-x64-setup": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.7/Tandim-v1.5.7-win-x64-setup.zip",
-      "sha256": "099ce5822d0f5eb717e01866305daa3d3a58cfa75be04ae4addcd4495a8e6c4e",
-      "bytes": 174725543
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.8/Tandim-v1.5.8-win-x64-setup.zip",
+      "sha256": "5b85c0d948ab44fb7920833e61aeae6fc0098867fe959682ddbbd551a073de02",
+      "bytes": 174532217
     },
     "win-x64-portable": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.7/Tandim-v1.5.7-win-x64-portable.zip",
-      "sha256": "8e900ce8add2816d82a5cf3a9a949971dfd2b362edbd4c9c9a64dc05c7dc7df9",
-      "bytes": 220754408
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.8/Tandim-v1.5.8-win-x64-portable.zip",
+      "sha256": "b3fdd3e41ef2702f06367c67b89a7d33239359dae5e35fc80411b60351c93e73",
+      "bytes": 220767003
     },
     "mac-arm64": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.7/Tandim-v1.5.7-mac-arm64.zip",
-      "sha256": "f0fc92a811c1a618ad6ad6e914ef260fb1c9b3256c6546c8942f92040d691dbc",
-      "bytes": 182550990
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.8/Tandim-v1.5.8-mac-arm64.zip",
+      "sha256": "ebb66304e47500e2f05660d74724c09a68fb95ad3c19741e90ffdd130f2f38f6",
+      "bytes": 182563004
     },
     "mac-x64": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.7/Tandim-v1.5.7-mac-x64.zip",
-      "sha256": "09ad4575af8179fa6757ee19dec82c7666f30ca69d6c330df3eff6719a98c10b",
-      "bytes": 189672634
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.8/Tandim-v1.5.8-mac-x64.zip",
+      "sha256": "234415a59e808c960d80834744f670634f654ec605af65e8d7e6f218c1ce6526",
+      "bytes": 189684642
     }
   }
 }
