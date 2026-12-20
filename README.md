@@ -7,7 +7,7 @@
 <p align="center"><b>The free desktop agent that works in plain sight.</b><br>For Windows and Mac. Arabic and Moroccan Darija supported.</p>
 
 <p align="center">
-  <a href="downloads/v1.5.8"><img alt="Version 1.5.8" src="https://img.shields.io/badge/version-1.5.8-2F5BEA"></a>
+  <a href="downloads/v1.5.9"><img alt="Version 1.5.9" src="https://img.shields.io/badge/version-1.5.9-2F5BEA"></a>
   <img alt="Windows and Mac" src="https://img.shields.io/badge/Windows%20%7C%20Mac-free-2F5BEA">
   <a href="https://www.paypal.com/paypalme/abodystudio"><img alt="Donate with PayPal" src="https://img.shields.io/badge/Donate-PayPal-0070E0?logo=paypal&logoColor=white"></a>
 </p>
@@ -22,27 +22,29 @@ Website: https://tandim.app/
 
 ## Download
 
-Version 1.5.8, released 20 December 2026. Free, with no account and no ads.
+Version 1.5.9, released 20 December 2026. Free, with no account and no ads.
 
 | System | File | Size |
 |---|---|---|
-| Windows 10 (2004 or later) and 11, 64-bit: installer (recommended) | [Tandim-v1.5.8-win-x64-setup.zip](https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.8/Tandim-v1.5.8-win-x64-setup.zip) | 166 MB |
-| Windows, no install (portable) | [Tandim-v1.5.8-win-x64-portable.zip](https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.8/Tandim-v1.5.8-win-x64-portable.zip) | 211 MB |
-| macOS 13 or later, Apple silicon (M1 and newer) | [Tandim-v1.5.8-mac-arm64.zip](https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.8/Tandim-v1.5.8-mac-arm64.zip) | 174 MB |
-| macOS 13 or later, Intel | [Tandim-v1.5.8-mac-x64.zip](https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.8/Tandim-v1.5.8-mac-x64.zip) | 181 MB |
+| Windows 10 (2004 or later) and 11, 64-bit: installer (recommended) | [Tandim-v1.5.9-win-x64-setup.zip](https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.9/Tandim-v1.5.9-win-x64-setup.zip) | 167 MB |
+| Windows, no install (portable) | [Tandim-v1.5.9-win-x64-portable.zip](https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.9/Tandim-v1.5.9-win-x64-portable.zip) | 211 MB |
+| macOS 13 or later, Apple silicon (M1 and newer) | [Tandim-v1.5.9-mac-arm64.zip](https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.9/Tandim-v1.5.9-mac-arm64.zip) | 174 MB |
+| macOS 13 or later, Intel | [Tandim-v1.5.9-mac-x64.zip](https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.9/Tandim-v1.5.9-mac-x64.zip) | 181 MB |
 
-The files are in the [`downloads/v1.5.8`](downloads/v1.5.8) folder. SHA-256 of each file:
+The files are in the [`downloads/v1.5.9`](downloads/v1.5.9) folder. SHA-256 of each file:
 
 ```
-5b85c0d948ab44fb7920833e61aeae6fc0098867fe959682ddbbd551a073de02  Tandim-v1.5.8-win-x64-setup.zip
-b3fdd3e41ef2702f06367c67b89a7d33239359dae5e35fc80411b60351c93e73  Tandim-v1.5.8-win-x64-portable.zip
-ebb66304e47500e2f05660d74724c09a68fb95ad3c19741e90ffdd130f2f38f6  Tandim-v1.5.8-mac-arm64.zip
-234415a59e808c960d80834744f670634f654ec605af65e8d7e6f218c1ce6526  Tandim-v1.5.8-mac-x64.zip
+3610f0204dda72b95381a4846cffdcdffb8501dc2db602126246587774444a5c  Tandim-v1.5.9-win-x64-setup.zip
+161b06dd5636694b424f839037a5905c833b208c06d76134dfdaf6215c6bbd0f  Tandim-v1.5.9-win-x64-portable.zip
+3e7adb7d5e2dc9b6fa071d2e1ac631529006f662376029463dcf51a3761e7ca8  Tandim-v1.5.9-mac-arm64.zip
+bb00e0c54cdef34be2c8122e14ec3114c7f91339bc379d354cca453fe5fee93b  Tandim-v1.5.9-mac-x64.zip
 ```
 
-New in 1.5.8: **Miro works where you can see it, and keeps listening.** To open an app it clicks it on the taskbar (or Dock) or opens it from Start (or Spotlight); to search the web it opens a new tab in your browser and types the words in the address bar. After "Hi Miro" and your request, Miro keeps listening: say the next one with no "Hi Miro", even after it answers (Settings > Shortcuts and voice > Keep listening after a request; say "that's all" or "thanks" to stop). Answer its questions out loud, like "yes", "I confirm" or "yes, always allow Spotify". Question cards no longer freeze: if Miro's page stops drawing, it reloads by itself with the card, and you can also answer from the tray or menu bar menu.
+New in 1.5.9: **Miro talks with its mouth and hands.** Its mouth moves while it says something out loud, and while it thinks it talks to itself now and then, with a finger up or an idea. The jumping cheer is now only for a finished mission or a long job; after something small, like closing a tab, Miro just nods and waits for you. New resting hands, low and out to the sides.
 
-Tandim updates itself: on 1.5.6 or 1.5.7, Miro offers 1.5.8 by itself. Coming from 1.5.5 or older? Download 1.5.8 once: on Windows run the new Setup (it installs over the old one and keeps your settings); on a Mac replace Tandim in Applications. Older versions stay in [`downloads/v1.5.7`](downloads/v1.5.7) and [`downloads/v1.5.6`](downloads/v1.5.6).
+Also since 1.5.8: Miro opens apps from the taskbar or Dock and types web searches in your browser where you can see it; after "Hi Miro" it keeps listening for your next request; you can answer its questions out loud ("yes, always allow Spotify"); and its question cards no longer freeze.
+
+Tandim updates itself: on 1.5.6 or newer, Miro offers 1.5.9 by itself. Coming from 1.5.5 or older? Download 1.5.9 once: on Windows run the new Setup (it installs over the old one and keeps your settings); on a Mac replace Tandim in Applications. Older versions stay in [`downloads/v1.5.8`](downloads/v1.5.8), [`downloads/v1.5.7`](downloads/v1.5.7) and [`downloads/v1.5.6`](downloads/v1.5.6).
 
 ### The first time you open it
 

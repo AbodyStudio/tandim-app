@@ -1,38 +1,38 @@
 {
   "name": "Tandim",
-  "version": "1.5.8",
+  "version": "1.5.9",
   "released": "2026-12-20",
   "page": "https://tandim.app/",
   "headline": {
-    "en": "Miro works where you can see it and keeps listening",
-    "fr": "Miro travaille sous vos yeux et reste à l’écoute",
-    "ar": "Miro يعمل أمام عينيك ويبقى يسمعك"
+    "en": "Miro talks with its mouth and hands",
+    "fr": "Miro parle avec la bouche et les mains",
+    "ar": "Miro يتكلم بفمه ويديه"
   },
   "notes": {
-    "en": "Miro opens apps from the taskbar or Dock and types web searches in your browser where you can see it. After \"Hi Miro\" it keeps listening for your next request, you can answer its questions out loud (\"yes, always allow Spotify\"), and its question cards no longer freeze.",
-    "fr": "Miro ouvre les apps depuis la barre des tâches ou le Dock et tape vos recherches dans votre navigateur, sous vos yeux. Après « Hi Miro », il reste à l’écoute de la demande suivante, vous pouvez répondre à ses questions à voix haute (« oui, toujours autoriser Spotify ») et ses cartes de question ne se figent plus.",
-    "ar": "يفتح Miro التطبيقات من شريط المهام أو Dock ويكتب عمليات البحث في متصفحك أمام عينيك. بعد «Hi Miro» يبقى يسمع طلبك التالي، ويمكنك الرد على أسئلته بصوتك («نعم، اسمح دائمًا لـ Spotify»)، ولم تعد بطاقات الأسئلة تتجمّد."
+    "en": "Miro’s mouth moves while it talks, and it thinks out loud with a finger up or an idea. The jumping cheer is kept for a finished mission or a long job; after something small Miro just nods and waits for you. New resting hands, and everything from 1.5.8: keeps listening after \"Hi Miro\", answers to its questions out loud, and cards that no longer freeze.",
+    "fr": "La bouche de Miro bouge quand il parle, et il réfléchit à voix haute, un doigt levé ou avec une idée. Le saut de joie est gardé pour une mission finie ou un long travail ; après une petite tâche, Miro fait juste oui de la tête et vous attend. Nouvelles mains au repos, et tout ce qu’apporte la 1.5.8 : il reste à l’écoute après « Hi Miro », vous répondez à ses questions à voix haute, et les cartes ne se figent plus.",
+    "ar": "يتحرك فم Miro وهو يتكلم، ويفكر بصوت مسموع بإصبع مرفوع أو بفكرة. القفزة الاحتفالية أصبحت فقط لمهمة مكتملة أو عمل طويل؛ وبعد المهام الصغيرة يومئ Miro برأسه وينتظرك. يدان جديدتان في وضع الراحة، وكل ما جاء في 1.5.8: يبقى يسمعك بعد «Hi Miro»، وترد على أسئلته بصوتك، ولم تعد البطاقات تتجمّد."
   },
   "files": {
     "win-x64-setup": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.8/Tandim-v1.5.8-win-x64-setup.zip",
-      "sha256": "5b85c0d948ab44fb7920833e61aeae6fc0098867fe959682ddbbd551a073de02",
-      "bytes": 174532217
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.9/Tandim-v1.5.9-win-x64-setup.zip",
+      "sha256": "3610f0204dda72b95381a4846cffdcdffb8501dc2db602126246587774444a5c",
+      "bytes": 174690731
     },
     "win-x64-portable": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.8/Tandim-v1.5.8-win-x64-portable.zip",
-      "sha256": "b3fdd3e41ef2702f06367c67b89a7d33239359dae5e35fc80411b60351c93e73",
-      "bytes": 220767003
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.9/Tandim-v1.5.9-win-x64-portable.zip",
+      "sha256": "161b06dd5636694b424f839037a5905c833b208c06d76134dfdaf6215c6bbd0f",
+      "bytes": 220768793
     },
     "mac-arm64": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.8/Tandim-v1.5.8-mac-arm64.zip",
-      "sha256": "ebb66304e47500e2f05660d74724c09a68fb95ad3c19741e90ffdd130f2f38f6",
-      "bytes": 182563004
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.9/Tandim-v1.5.9-mac-arm64.zip",
+      "sha256": "3e7adb7d5e2dc9b6fa071d2e1ac631529006f662376029463dcf51a3761e7ca8",
+      "bytes": 182564812
     },
     "mac-x64": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.8/Tandim-v1.5.8-mac-x64.zip",
-      "sha256": "234415a59e808c960d80834744f670634f654ec605af65e8d7e6f218c1ce6526",
-      "bytes": 189684642
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.9/Tandim-v1.5.9-mac-x64.zip",
+      "sha256": "bb00e0c54cdef34be2c8122e14ec3114c7f91339bc379d354cca453fe5fee93b",
+      "bytes": 189686436
     }
   }
 }
