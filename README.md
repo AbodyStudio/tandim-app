@@ -7,7 +7,7 @@
 <p align="center"><b>The free desktop agent that works in plain sight.</b><br>For Windows and Mac. Arabic and Moroccan Darija supported.</p>
 
 <p align="center">
-  <a href="downloads/v1.5.13"><img alt="Version 1.5.13" src="https://img.shields.io/badge/version-1.5.13-2F5BEA"></a>
+  <a href="downloads/v1.5.14"><img alt="Version 1.5.14" src="https://img.shields.io/badge/version-1.5.14-2F5BEA"></a>
   <img alt="Windows and Mac" src="https://img.shields.io/badge/Windows%20%7C%20Mac-free-2F5BEA">
   <a href="https://www.paypal.com/paypalme/abodystudio"><img alt="Donate with PayPal" src="https://img.shields.io/badge/Donate-PayPal-0070E0?logo=paypal&logoColor=white"></a>
 </p>
@@ -22,33 +22,33 @@ Website: https://tandim.app/
 
 ## Download
 
-Version 1.5.13, released 20 December 2026. Free, with no account and no ads.
+Version 1.5.14, released 20 December 2026. Free, with no account and no ads.
 
 | System | File | Size |
 |---|---|---|
-| Windows 10 (2004 or later) and 11, 64-bit: installer (recommended) | [Tandim-v1.5.13-win-x64-setup.zip](https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.13/Tandim-v1.5.13-win-x64-setup.zip) | 167 MB |
-| Windows, no install (portable) | [Tandim-v1.5.13-win-x64-portable.zip](https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.13/Tandim-v1.5.13-win-x64-portable.zip) | 211 MB |
-| macOS 13 or later, Apple silicon (M1 and newer) | [Tandim-v1.5.13-mac-arm64.zip](https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.13/Tandim-v1.5.13-mac-arm64.zip) | 174 MB |
-| macOS 13 or later, Intel | [Tandim-v1.5.13-mac-x64.zip](https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.13/Tandim-v1.5.13-mac-x64.zip) | 181 MB |
+| Windows 10 (2004 or later) and 11, 64-bit: installer (recommended) | [Tandim-v1.5.14-win-x64-setup.zip](https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.14/Tandim-v1.5.14-win-x64-setup.zip) | 166 MB |
+| Windows, no install (portable) | [Tandim-v1.5.14-win-x64-portable.zip](https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.14/Tandim-v1.5.14-win-x64-portable.zip) | 211 MB |
+| macOS 13 or later, Apple silicon (M1 and newer) | [Tandim-v1.5.14-mac-arm64.zip](https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.14/Tandim-v1.5.14-mac-arm64.zip) | 174 MB |
+| macOS 13 or later, Intel | [Tandim-v1.5.14-mac-x64.zip](https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.14/Tandim-v1.5.14-mac-x64.zip) | 181 MB |
 
-The files are in the [`downloads/v1.5.13`](downloads/v1.5.13) folder. SHA-256 of each file:
+The files are in the [`downloads/v1.5.14`](downloads/v1.5.14) folder. SHA-256 of each file:
 
 ```
-033b4fb41bf04b24a2e2ee7119c78a280c8c05f4cd66451902db38910b18e136  Tandim-v1.5.13-win-x64-setup.zip
-dd9a3c9a77c1ec9b72c6fbc8e75267532d5e474c7b6d5a111f127fd08f927dbf  Tandim-v1.5.13-win-x64-portable.zip
-dee30e1db507fe7f7dc9efcce246ce9f98d8c03e16a14c931bab9cec6785368d  Tandim-v1.5.13-mac-arm64.zip
-34462ec9c07c0b0931c24fbbb5d26769f51ada2ff7f9c0ea7cf823872f2925b9  Tandim-v1.5.13-mac-x64.zip
+a0f97dc4f81e3a9c65a2b9f57172668596df412c5724a1f141c4ff6cc78fb4b3  Tandim-v1.5.14-win-x64-setup.zip
+0ca3e7f9eb7e2361ad1803a43f2a40d9acae69e8febe4a8d664d0df8d695a025  Tandim-v1.5.14-win-x64-portable.zip
+13ac4732f0c39c71425f81f24ed8925ca39cb16c78ca5461cec6bbdbfeb6beae  Tandim-v1.5.14-mac-arm64.zip
+3660243524aa52475372380c4e21db58b6d37f97fbce19190ed543a346bbe0e6  Tandim-v1.5.14-mac-x64.zip
 ```
 
-New in 1.5.13: **Windows shows Tandim using your microphone.** Settings > Privacy and security > Microphone now lists Tandim, not Windows PowerShell: Tandim records the microphone itself, as it always has on a Mac. "Hi Miro", hold-to-talk and the speech check in Settings work as before. Only Windows' own speech recognition, used when no speech model can be, still listens through PowerShell. On a Mac nothing changes: it is 1.5.13 too, so both stay on one version.
+New in 1.5.14: **Miro hears you much sooner.** On short talk Whisper looked at too little sound, repeated itself and started over, so "Hi Miro" could take several seconds and what you asked could come out garbled. A name check now takes under a second. Web addresses and searches are typed right the first time (no more "lyoutube.com"): shortcut keys are pressed one at a time, and Miro checks the address bar before pressing Enter. And on Windows no PowerShell opens your microphone any more, not even Windows' own speech recognition, so Windows (Settings > Privacy and security > Microphone) lists only Tandim. Tandim for Mac is 1.5.14 too, with the same quicker hearing.
 
-From 1.5.12: switch between English, Arabic, French and Darija whenever you like, no more requests nobody made, answer Miro's questions out loud, "Miro, go to sleep", a calmer face, scrolling allowed by default, and Keep this PC (or Mac) awake.
+From 1.5.13 and 1.5.12: Tandim records the microphone itself on Windows; switch between English, Arabic, French and Darija whenever you like, no more requests nobody made, answer Miro's questions out loud, "Miro, go to sleep", a calmer face, scrolling allowed by default, and Keep this PC (or Mac) awake.
 
 From 1.5.9 and 1.5.10: the jumping cheer is only for a finished mission or a long job; after something small Miro just nods and waits for you. New resting hands, low and out to the sides.
 
 Also since 1.5.8: Miro opens apps from the taskbar or Dock and types web searches in your browser where you can see it; after "Hi Miro" it keeps listening for your next request; you can answer its questions out loud ("yes, always allow Spotify"); and its question cards no longer freeze.
 
-Tandim updates itself: on 1.5.6 or newer, Miro offers 1.5.13 by itself. Coming from 1.5.5 or older? Download 1.5.13 once: on Windows run the new Setup (it installs over the old one and keeps your settings); on a Mac replace Tandim in Applications. Older versions stay in [`downloads/v1.5.12`](downloads/v1.5.12), [`downloads/v1.5.11`](downloads/v1.5.11), [`downloads/v1.5.10`](downloads/v1.5.10), [`downloads/v1.5.9`](downloads/v1.5.9), [`downloads/v1.5.8`](downloads/v1.5.8), [`downloads/v1.5.7`](downloads/v1.5.7) and [`downloads/v1.5.6`](downloads/v1.5.6).
+Tandim updates itself: on 1.5.6 or newer, Miro offers 1.5.14 by itself. Coming from 1.5.5 or older? Download 1.5.14 once: on Windows run the new Setup (it installs over the old one and keeps your settings); on a Mac replace Tandim in Applications. Older versions stay in [`downloads/v1.5.13`](downloads/v1.5.13), [`downloads/v1.5.12`](downloads/v1.5.12), [`downloads/v1.5.11`](downloads/v1.5.11), [`downloads/v1.5.10`](downloads/v1.5.10), [`downloads/v1.5.9`](downloads/v1.5.9), [`downloads/v1.5.8`](downloads/v1.5.8), [`downloads/v1.5.7`](downloads/v1.5.7) and [`downloads/v1.5.6`](downloads/v1.5.6).
 
 ### The first time you open it
 
