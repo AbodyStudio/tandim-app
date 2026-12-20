@@ -1,38 +1,38 @@
 {
   "name": "Tandim",
-  "version": "1.5.12",
+  "version": "1.5.13",
   "released": "2026-12-20",
   "page": "https://tandim.app/",
   "headline": {
-    "en": "Miro follows your language and hears your yes",
-    "fr": "Miro suit votre langue et entend votre oui",
-    "ar": "Miro يتبع لغتك ويسمع موافقتك"
+    "en": "Windows shows Tandim using your microphone",
+    "fr": "Windows montre Tandim qui utilise votre micro",
+    "ar": "Windows يُظهر Tandim وهو يستخدم الميكروفون"
   },
   "notes": {
-    "en": "Switch between English, Arabic, French and Darija whenever you like: Miro finds the language of every request and no longer turns Arabic or Darija into English. It no longer runs requests nobody made in a quiet room. Answer its questions out loud: \"yes, do it\" or \"no, cancel\". Say \"Miro, go to sleep\" and it stops listening until you click it. A calmer face, scrolling allowed by default, and a new option to keep the computer awake.",
-    "fr": "Passez de l'anglais à l'arabe, au français ou à la darija quand vous voulez : Miro trouve la langue de chaque demande et ne change plus l'arabe ou la darija en anglais. Il ne lance plus de demandes que personne n'a faites dans une pièce silencieuse. Répondez à ses questions à voix haute : « oui, vas-y » ou « non, annule ». Dites « Miro, va dormir » et il n'écoute plus jusqu'à votre clic. Un visage plus calme, le défilement permis par défaut, et une option pour garder l'ordinateur éveillé.",
-    "ar": "انتقل بين الإنجليزية والعربية والفرنسية والدارجة متى شئت: يجد Miro لغة كل طلب ولم يعد يحوّل العربية أو الدارجة إلى الإنجليزية. ولم يعد ينفذ طلبات لم يقلها أحد في غرفة هادئة. أجب عن أسئلته بصوتك: «نعم، افعلها» أو «لا، ألغِ». قل «Miro، نعس» فيتوقف عن الاستماع حتى تنقر عليه. وجه أهدأ، والتمرير مسموح افتراضيا، وخيار جديد لإبقاء الكمبيوتر مستيقظا."
+    "en": "Windows now shows Tandim, not Windows PowerShell, using your microphone (Settings > Privacy and security > Microphone): Tandim records it itself, as it always has on a Mac. \"Hi Miro\", hold-to-talk and the speech check work as before. Only Windows speech recognition, used when no speech model can be, still listens through PowerShell. On a Mac, nothing changes.",
+    "fr": "Windows affiche maintenant Tandim, et non Windows PowerShell, comme l'app qui utilise votre micro (Paramètres > Confidentialité et sécurité > Microphone) : Tandim l'enregistre lui-même, comme toujours sur Mac. « Hi Miro », parler en maintenant la touche et le test de la parole marchent comme avant. Seule la reconnaissance vocale de Windows, utilisée quand aucun modèle de parole ne peut l'être, écoute encore par PowerShell. Sur Mac, rien ne change.",
+    "ar": "يعرض Windows الآن Tandim، لا Windows PowerShell، كالتطبيق الذي يستخدم الميكروفون (الإعدادات > الخصوصية والأمان > الميكروفون): يسجّل Tandim الصوت بنفسه، كما يفعل دائما على Mac. «Hi Miro» والتحدث مع الضغط على المفتاح واختبار الكلام تعمل كما كانت. فقط التعرف على الكلام من Windows، المستخدم حين لا يمكن استخدام أي نموذج كلام، ما زال يستمع عبر PowerShell. على Mac لا شيء يتغير."
   },
   "files": {
     "win-x64-setup": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.12/Tandim-v1.5.12-win-x64-setup.zip",
-      "sha256": "b2a0fc9e88e804a9c98a273dc59ca0315ccfa86048d44bed403ea6612649be3d",
-      "bytes": 174571183
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.13/Tandim-v1.5.13-win-x64-setup.zip",
+      "sha256": "033b4fb41bf04b24a2e2ee7119c78a280c8c05f4cd66451902db38910b18e136",
+      "bytes": 174596973
     },
     "win-x64-portable": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.12/Tandim-v1.5.12-win-x64-portable.zip",
-      "sha256": "b161d25bfe33ef412ad556a064bf23d9f284838caba9f3f8e419d9c70098ea5c",
-      "bytes": 220777597
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.13/Tandim-v1.5.13-win-x64-portable.zip",
+      "sha256": "dd9a3c9a77c1ec9b72c6fbc8e75267532d5e474c7b6d5a111f127fd08f927dbf",
+      "bytes": 220790533
     },
     "mac-arm64": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.12/Tandim-v1.5.12-mac-arm64.zip",
-      "sha256": "1a7c8d33b5e5fe516084984b21227fa790a74a2c3323e7ecc11a8f0d5a38aa1e",
-      "bytes": 182574303
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.13/Tandim-v1.5.13-mac-arm64.zip",
+      "sha256": "dee30e1db507fe7f7dc9efcce246ce9f98d8c03e16a14c931bab9cec6785368d",
+      "bytes": 182574424
     },
     "mac-x64": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.12/Tandim-v1.5.12-mac-x64.zip",
-      "sha256": "701999880798df61d4f68b3f25c7150c804deb97160e3c10acf5ac56239d78bb",
-      "bytes": 189695937
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.13/Tandim-v1.5.13-mac-x64.zip",
+      "sha256": "34462ec9c07c0b0931c24fbbb5d26769f51ada2ff7f9c0ea7cf823872f2925b9",
+      "bytes": 189696055
     }
   }
 }
