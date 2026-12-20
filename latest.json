@@ -1,38 +1,38 @@
 {
   "name": "Tandim",
-  "version": "1.5.11",
+  "version": "1.5.12",
   "released": "2026-12-20",
   "page": "https://tandim.app/",
   "headline": {
-    "en": "Miro lets you finish talking",
-    "fr": "Miro vous laisse finir de parler",
-    "ar": "Miro يتركك تكمل كلامك"
+    "en": "Miro follows your language and hears your yes",
+    "fr": "Miro suit votre langue et entend votre oui",
+    "ar": "Miro يتبع لغتك ويسمع موافقتك"
   },
   "notes": {
-    "en": "Miro no longer cuts you off: a short pause to think no longer ends a request. It waits for the pause you chose in Settings, and long requests are kept whole. Its mouth now moves only while you hear its voice, never for words only shown. While it thinks it puts a hand to its chin, mouth closed. And it moves in step with the work: the tap shows the moment it clicks, with no jumps, and no flying pose while it stands still.",
-    "fr": "Miro ne vous coupe plus la parole : une courte pause pour réfléchir ne termine plus la demande. Il attend la pause choisie dans les Réglages, et les longues demandes sont gardées en entier. Sa bouche ne bouge plus que lorsque vous entendez sa voix, jamais pour des mots seulement affichés. Quand il réfléchit, il pose une main sous le menton, bouche fermée. Et il bouge au rythme du travail : le clic se voit au moment où il clique, sans saut, et sans pose de vol quand il ne bouge pas.",
-    "ar": "لم يعد Miro يقاطعك: التوقف القصير للتفكير لم يعد ينهي الطلب. ينتظر مدة التوقف التي اخترتها في الإعدادات، وتُحفظ الطلبات الطويلة كاملة. صار فمه يتحرك فقط وأنت تسمع صوته، وليس للكلمات المعروضة فقط. وعندما يفكر يضع يده تحت ذقنه وفمه مغلق. ويتحرك بتناغم مع العمل: تظهر النقرة لحظة النقر، دون قفزات، ودون وضعية الطيران وهو واقف."
+    "en": "Switch between English, Arabic, French and Darija whenever you like: Miro finds the language of every request and no longer turns Arabic or Darija into English. It no longer runs requests nobody made in a quiet room. Answer its questions out loud: \"yes, do it\" or \"no, cancel\". Say \"Miro, go to sleep\" and it stops listening until you click it. A calmer face, scrolling allowed by default, and a new option to keep the computer awake.",
+    "fr": "Passez de l'anglais à l'arabe, au français ou à la darija quand vous voulez : Miro trouve la langue de chaque demande et ne change plus l'arabe ou la darija en anglais. Il ne lance plus de demandes que personne n'a faites dans une pièce silencieuse. Répondez à ses questions à voix haute : « oui, vas-y » ou « non, annule ». Dites « Miro, va dormir » et il n'écoute plus jusqu'à votre clic. Un visage plus calme, le défilement permis par défaut, et une option pour garder l'ordinateur éveillé.",
+    "ar": "انتقل بين الإنجليزية والعربية والفرنسية والدارجة متى شئت: يجد Miro لغة كل طلب ولم يعد يحوّل العربية أو الدارجة إلى الإنجليزية. ولم يعد ينفذ طلبات لم يقلها أحد في غرفة هادئة. أجب عن أسئلته بصوتك: «نعم، افعلها» أو «لا، ألغِ». قل «Miro، نعس» فيتوقف عن الاستماع حتى تنقر عليه. وجه أهدأ، والتمرير مسموح افتراضيا، وخيار جديد لإبقاء الكمبيوتر مستيقظا."
   },
   "files": {
     "win-x64-setup": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.11/Tandim-v1.5.11-win-x64-setup.zip",
-      "sha256": "8559b31bb0bd78b64256cd78c0bdcecea23a93764102ee591e6ff99b1f2cd104",
-      "bytes": 174627704
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.12/Tandim-v1.5.12-win-x64-setup.zip",
+      "sha256": "b2a0fc9e88e804a9c98a273dc59ca0315ccfa86048d44bed403ea6612649be3d",
+      "bytes": 174571183
     },
     "win-x64-portable": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.11/Tandim-v1.5.11-win-x64-portable.zip",
-      "sha256": "da01d0c61a9415a8a0948f0fd8dbed4cb09b1d517c7e6869602c5ee2f0fd926c",
-      "bytes": 220771088
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.12/Tandim-v1.5.12-win-x64-portable.zip",
+      "sha256": "b161d25bfe33ef412ad556a064bf23d9f284838caba9f3f8e419d9c70098ea5c",
+      "bytes": 220777597
     },
     "mac-arm64": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.11/Tandim-v1.5.11-mac-arm64.zip",
-      "sha256": "dfee1f453e375b7b8b2e6a947793e37df3e85f71da44a4653798f18fbfafbbb1",
-      "bytes": 182567903
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.12/Tandim-v1.5.12-mac-arm64.zip",
+      "sha256": "1a7c8d33b5e5fe516084984b21227fa790a74a2c3323e7ecc11a8f0d5a38aa1e",
+      "bytes": 182574303
     },
     "mac-x64": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.11/Tandim-v1.5.11-mac-x64.zip",
-      "sha256": "34045585ca5c8531dc130067d1f7c4d3e74835b4f1b898f1e29bf544bb026641",
-      "bytes": 189689539
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.12/Tandim-v1.5.12-mac-x64.zip",
+      "sha256": "701999880798df61d4f68b3f25c7150c804deb97160e3c10acf5ac56239d78bb",
+      "bytes": 189695937
     }
   }
 }
