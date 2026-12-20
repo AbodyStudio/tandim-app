@@ -3,6 +3,11 @@
   "version": "1.5.6",
   "released": "2026-12-19",
   "page": "https://tandim.app/",
+  "headline": {
+    "en": "Tandim now updates itself",
+    "fr": "Tandim se met à jour tout seul",
+    "ar": "Tandim يحدّث نفسه بنفسه"
+  },
   "notes": {
     "en": "Tandim now updates itself: no uninstalling, and your settings stay.",
     "fr": "Tandim se met maintenant à jour tout seul : rien à désinstaller, et vos réglages restent.",
