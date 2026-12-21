@@ -9,9 +9,9 @@
     "ar": "Miro يسمعك أسرع بكثير"
   },
   "notes": {
-    "en": "Miro hears you much sooner. On short talk Whisper repeated itself and started over, so \"Hi Miro\" could take several seconds and requests could come out garbled; a name check now takes under a second. Web addresses are typed right the first time: no more \"lyoutube.com\", and Miro checks the address bar before pressing Enter. \"Imiro\" counts as \"Hi Miro\". On Windows no PowerShell opens your microphone any more, not even Windows' own speech recognition.",
-    "fr": "Miro vous entend bien plus vite. Sur une parole courte, Whisper se répétait et recommençait : « Hi Miro » pouvait prendre plusieurs secondes et les demandes sortaient mal écrites. Une vérification du nom prend maintenant moins d'une seconde. Les adresses web sont tapées juste du premier coup : plus de « lyoutube.com », et Miro vérifie la barre d'adresse avant Entrée. Sur Windows, plus aucun PowerShell n'ouvre votre micro, même pas la reconnaissance vocale de Windows.",
-    "ar": "صار Miro يسمعك أسرع بكثير. مع الكلام القصير كان Whisper يكرر نفسه ويعيد من البداية، فكانت «Hi Miro» تأخذ عدة ثوان وكانت الطلبات تُكتب خطأ. الآن يأخذ التحقق من الاسم أقل من ثانية. وتُكتب عناوين المواقع صحيحة من أول مرة: لا مزيد من «lyoutube.com»، ويتحقق Miro من شريط العنوان قبل الضغط على Enter. وعلى Windows لم يعد أي PowerShell يفتح الميكروفون، ولا حتى التعرف على الكلام من Windows."
+    "en": "Miro hears you much sooner. On short talk Whisper repeated itself and started over, so \"Hi Miro\" could take several seconds and requests could come out garbled; a name check now takes under a second. Web addresses are typed right the first time: no more \"lyoutube.com\", and Miro checks the address bar before pressing Enter. \"Imiro\" counts as \"Hi Miro\". On Windows no PowerShell opens your microphone any more, not even Windows' own speech recognition. Tandim now runs on Linux (Ubuntu) too.",
+    "fr": "Miro vous entend bien plus vite. Sur une parole courte, Whisper se répétait et recommençait : « Hi Miro » pouvait prendre plusieurs secondes et les demandes sortaient mal écrites. Une vérification du nom prend maintenant moins d'une seconde. Les adresses web sont tapées juste du premier coup : plus de « lyoutube.com », et Miro vérifie la barre d'adresse avant Entrée. Sur Windows, plus aucun PowerShell n'ouvre votre micro, même pas la reconnaissance vocale de Windows. Tandim fonctionne maintenant aussi sous Linux (Ubuntu).",
+    "ar": "صار Miro يسمعك أسرع بكثير. مع الكلام القصير كان Whisper يكرر نفسه ويعيد من البداية، فكانت «Hi Miro» تأخذ عدة ثوان وكانت الطلبات تُكتب خطأ. الآن يأخذ التحقق من الاسم أقل من ثانية. وتُكتب عناوين المواقع صحيحة من أول مرة: لا مزيد من «lyoutube.com»، ويتحقق Miro من شريط العنوان قبل الضغط على Enter. وعلى Windows لم يعد أي PowerShell يفتح الميكروفون، ولا حتى التعرف على الكلام من Windows. وصار Tandim يعمل على Linux (Ubuntu) أيضا."
   },
   "files": {
     "win-x64-setup": {
@@ -33,6 +33,16 @@
       "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.14/Tandim-v1.5.14-mac-x64.zip",
       "sha256": "3660243524aa52475372380c4e21db58b6d37f97fbce19190ed543a346bbe0e6",
       "bytes": 189696778
+    },
+    "linux-x64": {
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.14/Tandim-v1.5.14-linux-x64.zip",
+      "sha256": "d08be99ac1eb5f21c220ef5baaf53b01742ea40692dbffb5ef4f580b839632ba",
+      "bytes": 185240218
+    },
+    "linux-arm64": {
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.14/Tandim-v1.5.14-linux-arm64.zip",
+      "sha256": "a84c762a5f5ee9fb7f4e9b3327ae08a588c220717c5a8272d1a64078b0690a26",
+      "bytes": 185013334
     }
   }
 }
