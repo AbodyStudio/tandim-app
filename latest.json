@@ -1,48 +1,48 @@
 {
   "name": "Tandim",
-  "version": "1.5.16",
+  "version": "1.5.17",
   "released": "2026-12-23",
   "page": "https://tandim.app/",
   "headline": {
-    "en": "A dictation key: Miro types what you say, anywhere",
-    "fr": "Une touche de dictée : Miro tape ce que vous dites, partout",
-    "ar": "مفتاح للإملاء: يكتب Miro ما تقوله في أي مكان"
+    "en": "Right-click Miro for the menu",
+    "fr": "Clic droit sur Miro pour le menu",
+    "ar": "انقر بالزر الأيمن على Miro لفتح القائمة"
   },
   "notes": {
-    "en": "A dictation key. Hold Ctrl+Alt+Space (Command+Shift+Space on a Mac) and talk, or tap it, talk and tap again: what you say is typed where your text cursor is, in any app, as you pause. No \"type\", no \"Hi Miro\", no AI: it all happens offline on your computer, and nothing you dictate is kept. Say \"scratch that\" (\"efface ça\", \"امسح هذا\") to take back what was just typed. Never in password boxes. Change the keys in Settings. Miro works as before.",
-    "fr": "Une touche de dictée. Maintenez Ctrl+Alt+Espace (Commande+Maj+Espace sur Mac) et parlez, ou appuyez, parlez et appuyez de nouveau : ce que vous dites est tapé là où se trouve votre curseur, dans n'importe quelle app, à chaque pause. Sans « tape », sans « Hi Miro », sans IA : tout se passe hors ligne sur votre ordinateur, et rien n'est gardé. Dites « efface ça » pour reprendre ce qui vient d'être tapé. Jamais dans un mot de passe. Miro fonctionne comme avant.",
-    "ar": "مفتاح للإملاء. اضغط مطولا على Ctrl+Alt+Space (أو Command+Shift+Space على Mac) وتكلم، أو اضغط مرة وتكلم ثم اضغط مرة أخرى: يُكتب ما تقوله حيث يوجد مؤشر الكتابة، في أي تطبيق، كلما توقفت قليلا. بلا «اكتب» وبلا «Hi Miro» وبلا ذكاء اصطناعي: كل شيء على حاسوبك دون إنترنت، ولا يُحفظ شيء مما تمليه. قل «امسح هذا» لحذف ما كُتب للتو. لا يكتب أبدا في خانات كلمات المرور. ويعمل Miro كما كان."
+    "en": "Right-click Miro on the screen (Control+click on a Mac) and the menu of the Tandim icon opens right next to it: Ask Tandim, Stop task, the Settings pages, Reload Miro, About and Quit. New in that menu: Check for updates, and Miro says at once what it found. A click still opens the command box and a drag still moves Miro. With 1.5.16's dictation key: hold Ctrl+Alt+Space (Command+Shift+Space on a Mac) and talk, and what you say is typed where your cursor is, offline.",
+    "fr": "Clic droit sur Miro à l'écran (Contrôle+clic sur Mac) : le menu de l'icône Tandim s'ouvre juste à côté, avec Ask Tandim, Stop task, les pages des réglages, Reload Miro, About et Quit. Nouveau dans ce menu : Check for updates, et Miro dit tout de suite ce qu'il a trouvé. Un clic ouvre toujours la zone de commande et un glisser déplace Miro. Avec la touche de dictée de 1.5.16 : maintenez Ctrl+Alt+Espace (Commande+Maj+Espace sur Mac) et parlez, le texte est tapé là où se trouve votre curseur, hors ligne.",
+    "ar": "انقر بالزر الأيمن على Miro في الشاشة (أو Control مع النقر على Mac) فتُفتح قائمة أيقونة Tandim بجانبه: Ask Tandim وStop task وصفحات الإعدادات وReload Miro وAbout وQuit. الجديد في هذه القائمة: Check for updates، ويخبرك Miro فورا بما وجده. النقر ما زال يفتح خانة الأوامر والسحب يحرك Miro. ومع مفتاح الإملاء في 1.5.16: اضغط مطولا على Ctrl+Alt+Space وتكلم، فيُكتب ما تقوله حيث يوجد المؤشر، دون إنترنت."
   },
   "files": {
     "win-x64-setup": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.16/Tandim-v1.5.16-win-x64-setup.zip",
-      "sha256": "b71d659c7c27cbfe484775275a0da08214b21a9656b0c09a21bf24fbbb91e85a",
-      "bytes": 174697886
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.17/Tandim-v1.5.17-win-x64-setup.zip",
+      "sha256": "f86c4051ddee36a57289fceb33fad4ddfc34aea77cd1284595a380b5459c6f97",
+      "bytes": 174602777
     },
     "win-x64-portable": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.16/Tandim-v1.5.16-win-x64-portable.zip",
-      "sha256": "8fa18bb857961017809c1ffbec866ad4ea5c07a494101e30ad9de277c9ab29eb",
-      "bytes": 220795707
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.17/Tandim-v1.5.17-win-x64-portable.zip",
+      "sha256": "faff95043b6754b8a40ec32387b0256da1d68460fa56ea579714a858c17230d5",
+      "bytes": 220796700
     },
     "mac-arm64": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.16/Tandim-v1.5.16-mac-arm64.zip",
-      "sha256": "30209fc676c035b4fdd9b39c59e144e1d5e15bdef29b72c7c1e7e93339f9f820",
-      "bytes": 182589947
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.17/Tandim-v1.5.17-mac-arm64.zip",
+      "sha256": "a8c2f8d4071a7288f5a2c0c974387825295e3be253193ec5f08a8fe7a14455f2",
+      "bytes": 182590992
     },
     "mac-x64": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.16/Tandim-v1.5.16-mac-x64.zip",
-      "sha256": "4e29fbb1e3e89532be962b4e9d5c14ed656ba9fcdb4d91c5b174c4a4363644c9",
-      "bytes": 189711573
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.17/Tandim-v1.5.17-mac-x64.zip",
+      "sha256": "9c646d8bb96d3cf9fa91518f6616863f8bd08f20d1f4e5fd89221ad35be60283",
+      "bytes": 189712628
     },
     "linux-x64": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.16/Tandim-v1.5.16-linux-x64.zip",
-      "sha256": "69e60515f6fef7c9f9aac99ffd99c3c5ba38a1cdadc00a60250db327c4e74de2",
-      "bytes": 185254711
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.17/Tandim-v1.5.17-linux-x64.zip",
+      "sha256": "42f6cb29cff85d4770f71df4b959918c5ebde5908382f9bb614a7f37d6bfc60e",
+      "bytes": 185255702
     },
     "linux-arm64": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.16/Tandim-v1.5.16-linux-arm64.zip",
-      "sha256": "973b968171064609823ccb588ab2f80f2935acf349cca7758af5dfcf3895c926",
-      "bytes": 185027835
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.17/Tandim-v1.5.17-linux-arm64.zip",
+      "sha256": "1a5978e19c544a56cfa8b6c6b6e9f3ad63cfabb04feacece648f6a25b961dfdb",
+      "bytes": 185028827
     }
   }
 }
