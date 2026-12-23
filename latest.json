@@ -1,48 +1,48 @@
 {
   "name": "Tandim",
-  "version": "1.5.18",
+  "version": "1.5.19",
   "released": "2026-12-23",
   "page": "https://tandim.app/",
   "headline": {
-    "en": "Answer Miro out loud, and it listens better",
-    "fr": "Répondez à Miro à voix haute, il écoute mieux",
-    "ar": "أجب Miro بصوتك، وأصبح يسمعك أفضل"
+    "en": "Miro writes what you say through your pauses",
+    "fr": "Miro écrit ce que vous dites, même quand vous marquez une pause",
+    "ar": "Miro يكتب ما تقوله حتى عندما تتوقف لتفكر"
   },
   "notes": {
-    "en": "When Miro asks what to do, just say it: \"send it\" or \"the second one\", no click needed. Saying only \"Miro\" now always gets a wave, kind words like \"you are a good boy\" get a kiss, and a question gets \"Okay, let me see\". While you dictate, Miro stays quiet at your text, types it line by line and shows \"Continue…\". No more stray letter before a subject or an address, and no more requests made up from a quiet room. Cards say \"Delete 10 times\". Also new lately: right-click Miro for the menu, and the dictation key.",
-    "fr": "Quand Miro demande quoi faire, dites-le : « envoie-le » ou « la deuxième », sans cliquer. Dire seulement « Miro » lui fait toujours signe, un compliment lui vaut un bisou, et une question reçoit « D'accord, voyons voir ». Pendant la dictée, Miro se tait, reste au texte, le tape ligne par ligne et affiche « Continue… ». Plus de lettre en trop avant un objet ou une adresse, ni de demande inventée à partir du silence. Les cartes disent « Delete 10 fois ». Aussi : clic droit sur Miro pour le menu, et la touche de dictée.",
-    "ar": "عندما يسألك Miro ماذا يفعل، قلها فقط: «أرسلها» أو «الثانية»، دون نقر. ويلوّح لك دائما عندما تقول «ميرو» وحدها، ويرسل قبلة عندما تقول له كلاما لطيفا مثل «نتا ذكي»، ويجيب عن سؤالك بـ«واخا، نشوف». وأثناء الإملاء يبقى صامتا عند النص، ويكتبه سطرا بسطر ويعرض «Continue…». ولم يعد يكتب حرفا زائدا قبل الموضوع أو العنوان، ولا يبدأ أوامر تخيّلها من الصمت. وجديد أيضا: النقر بالزر الأيمن على Miro يفتح القائمة، ومفتاح الإملاء."
+    "en": "Take your time while writing by voice: after \"Miro, type …\", stop to think and go on, with no name. Miro types the rest right after the text and says nothing while you write, so your next sentence is never taken for a new request. Say \"that's all\" when you have finished, or \"stop\" to stop at once. No more stray letter in the address bar (\"ldocs.google.com\"): Miro now reaches and empties boxes without letter shortcuts, and checks the box is empty before it types.",
+    "fr": "Prenez votre temps en écrivant à la voix : après « Miro, tape … », marquez une pause pour réfléchir, puis continuez sans dire son nom. Miro tape la suite juste après le texte et se tait pendant que vous écrivez : votre phrase suivante n'est jamais prise pour une nouvelle demande. Dites « c'est tout » quand vous avez fini, ou « stop » pour arrêter tout de suite. Plus de lettre en trop dans la barre d'adresse (« ldocs.google.com ») : Miro vide les champs sans raccourci à lettre et vérifie qu'ils sont vides avant de taper.",
+    "ar": "خذ وقتك عندما تكتب بصوتك: بعد «Miro، اكتب …» توقف لتفكر ثم أكمل دون أن تقول اسمه. يكتب Miro الباقي بعد النص مباشرة، ويبقى صامتا وأنت تكتب، فلا تصبح جملتك التالية طلبا جديدا. قل «خلاص» عندما تنتهي، أو «توقف» ليتوقف فورا. ولم يعد يكتب حرفا زائدا في شريط العنوان («ldocs.google.com»): أصبح Miro يفرغ الخانات دون اختصارات بالحروف، ويتأكد أنها فارغة قبل أن يكتب."
   },
   "files": {
     "win-x64-setup": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.18/Tandim-v1.5.18-win-x64-setup.zip",
-      "sha256": "11c63108b9312dab49b0fa337a9be456f073d2c6b129a4a2ebba0153f49da933",
-      "bytes": 174717963
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.19/Tandim-v1.5.19-win-x64-setup.zip",
+      "sha256": "9028b9f634e76f5c62ffda9dd0264c398396a0f4862dc19a3874a45108f4d2f7",
+      "bytes": 174729567
     },
     "win-x64-portable": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.18/Tandim-v1.5.18-win-x64-portable.zip",
-      "sha256": "9437d7f3d0a950c642ca652bf84d1760df35c6267668f862beaf1a62db29c99a",
-      "bytes": 220807150
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.19/Tandim-v1.5.19-win-x64-portable.zip",
+      "sha256": "97118859138bbffa52569cc87c5f2d3731bb96659d985097a295f59b8f86b7c0",
+      "bytes": 220810088
     },
     "mac-arm64": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.18/Tandim-v1.5.18-mac-arm64.zip",
-      "sha256": "8f375f052e0c209958774e8b00504649ee88ba90af078759fe85a2ba622564d1",
-      "bytes": 182601176
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.19/Tandim-v1.5.19-mac-arm64.zip",
+      "sha256": "272f6987e456873a715c375cceaacea500b3ad5c739af19418eee619ac72623d",
+      "bytes": 182604075
     },
     "mac-x64": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.18/Tandim-v1.5.18-mac-x64.zip",
-      "sha256": "3b6b3caeacc71b8f871b2e475d7864bddf20867c642b2fa1d214f56b94850026",
-      "bytes": 189722800
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.19/Tandim-v1.5.19-mac-x64.zip",
+      "sha256": "6687cb237672eae59f7f94bf532606007bb598310fef08e69faf5400ac5dd85b",
+      "bytes": 189725700
     },
     "linux-x64": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.18/Tandim-v1.5.18-linux-x64.zip",
-      "sha256": "a503ced84bdd018140ca71e205e40fcc7f5f53e48d2a910ff7eae713e91110cc",
-      "bytes": 185265709
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.19/Tandim-v1.5.19-linux-x64.zip",
+      "sha256": "ada017f570d25c8bc9a8b4586adff7e1de9ea290f0c53d912a3f2e6ce7ec78b2",
+      "bytes": 185269139
     },
     "linux-arm64": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.18/Tandim-v1.5.18-linux-arm64.zip",
-      "sha256": "6e23957e9310bb432da903ee8f020c8fe719aa1d5226316ecf101d7df1fb9f9b",
-      "bytes": 185038842
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.19/Tandim-v1.5.19-linux-arm64.zip",
+      "sha256": "202522cc5c8105c74d9f0b494faf8f2d9becbc71781645d08c8f380d57098cac",
+      "bytes": 185042272
     }
   }
 }
