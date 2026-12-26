@@ -1,48 +1,48 @@
 {
   "name": "Tandim",
-  "version": "1.5.19",
-  "released": "2026-12-23",
+  "version": "1.5.20",
+  "released": "2026-12-26",
   "page": "https://tandim.app/",
   "headline": {
-    "en": "Miro writes what you say through your pauses",
-    "fr": "Miro écrit ce que vous dites, même quand vous marquez une pause",
-    "ar": "Miro يكتب ما تقوله حتى عندما تتوقف لتفكر"
+    "en": "Talk over Miro: it stops and listens",
+    "fr": "Coupez la parole à Miro : il s'arrête et vous écoute",
+    "ar": "قاطع Miro وهو يتكلم: يتوقف ويستمع إليك"
   },
   "notes": {
-    "en": "Take your time while writing by voice: after \"Miro, type …\", stop to think and go on, with no name. Miro types the rest right after the text and says nothing while you write, so your next sentence is never taken for a new request. Say \"that's all\" when you have finished, or \"stop\" to stop at once. No more stray letter in the address bar (\"ldocs.google.com\"): Miro now reaches and empties boxes without letter shortcuts, and checks the box is empty before it types.",
-    "fr": "Prenez votre temps en écrivant à la voix : après « Miro, tape … », marquez une pause pour réfléchir, puis continuez sans dire son nom. Miro tape la suite juste après le texte et se tait pendant que vous écrivez : votre phrase suivante n'est jamais prise pour une nouvelle demande. Dites « c'est tout » quand vous avez fini, ou « stop » pour arrêter tout de suite. Plus de lettre en trop dans la barre d'adresse (« ldocs.google.com ») : Miro vide les champs sans raccourci à lettre et vérifie qu'ils sont vides avant de taper.",
-    "ar": "خذ وقتك عندما تكتب بصوتك: بعد «Miro، اكتب …» توقف لتفكر ثم أكمل دون أن تقول اسمه. يكتب Miro الباقي بعد النص مباشرة، ويبقى صامتا وأنت تكتب، فلا تصبح جملتك التالية طلبا جديدا. قل «خلاص» عندما تنتهي، أو «توقف» ليتوقف فورا. ولم يعد يكتب حرفا زائدا في شريط العنوان («ldocs.google.com»): أصبح Miro يفرغ الخانات دون اختصارات بالحروف، ويتأكد أنها فارغة قبل أن يكتب."
+    "en": "Talk with Miro like with a person. While Miro reads an answer out loud, just start talking: it stops at once and listens, with no \"Hi Miro\", and knows what it was saying when you cut in. Your words are written down while you pause, in one pass instead of up to four, so Miro hears you sooner, and a pause to think in the middle still makes one request. Not perfect English is fine: Miro goes by what you mean. A question card that waits is answered first (\"send it\"). On Linux, talking over Miro needs eSpeak NG (sudo apt install espeak-ng).",
+    "fr": "Parlez avec Miro comme avec une personne. Pendant que Miro lit une réponse à voix haute, parlez simplement : il s'arrête tout de suite et vous écoute, sans « Salut Miro », et sait ce qu'il disait quand vous l'avez coupé. Vos mots sont écrits pendant que vous marquez une pause, en une seule passe au lieu de quatre au plus : Miro vous entend plus vite, et une pause pour réfléchir au milieu donne toujours une seule demande. Un anglais imparfait ne pose aucun problème : Miro comprend ce que vous voulez dire. Une carte de question qui attend reçoit votre réponse en premier (« envoie-le »). Sous Linux, couper la parole à Miro demande eSpeak NG (sudo apt install espeak-ng).",
+    "ar": "تحدث مع Miro كما تتحدث مع شخص. عندما يقرأ Miro جوابا بصوت عال، ابدأ الكلام فقط: يتوقف فورا ويستمع إليك دون «مرحبا Miro»، ويعرف ما كان يقوله عندما قاطعته. تُكتب كلماتك وأنت تتوقف، في مرة واحدة بدل أربع مرات، فيسمعك Miro أسرع، ووقفة للتفكير في وسط كلامك تبقى طلبا واحدا. لا بأس إن لم تكن لغتك الإنجليزية مثالية: يفهم Miro ما تقصده. وبطاقة السؤال التي تنتظر تأخذ جوابك أولا («أرسلها»). على لينكس، تحتاج مقاطعة Miro إلى eSpeak NG (sudo apt install espeak-ng)."
   },
   "files": {
     "win-x64-setup": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.19/Tandim-v1.5.19-win-x64-setup.zip",
-      "sha256": "9028b9f634e76f5c62ffda9dd0264c398396a0f4862dc19a3874a45108f4d2f7",
-      "bytes": 174729567
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.20/Tandim-v1.5.20-win-x64-setup.zip",
+      "sha256": "72348be8df68887215ee37eb54418fc136b6dd686c5054fe3a2869659ce030a1",
+      "bytes": 174600903
     },
     "win-x64-portable": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.19/Tandim-v1.5.19-win-x64-portable.zip",
-      "sha256": "97118859138bbffa52569cc87c5f2d3731bb96659d985097a295f59b8f86b7c0",
-      "bytes": 220810088
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.20/Tandim-v1.5.20-win-x64-portable.zip",
+      "sha256": "584e4c64838d0561707171c3104fc352f358f064ee03578e98bd85c6760eebbf",
+      "bytes": 220816511
     },
     "mac-arm64": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.19/Tandim-v1.5.19-mac-arm64.zip",
-      "sha256": "272f6987e456873a715c375cceaacea500b3ad5c739af19418eee619ac72623d",
-      "bytes": 182604075
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.20/Tandim-v1.5.20-mac-arm64.zip",
+      "sha256": "661e0aadaa6d3c20dfcf2399b415fc88841591482d05e1b0b70dc3a9c70084bc",
+      "bytes": 182610549
     },
     "mac-x64": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.19/Tandim-v1.5.19-mac-x64.zip",
-      "sha256": "6687cb237672eae59f7f94bf532606007bb598310fef08e69faf5400ac5dd85b",
-      "bytes": 189725700
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.20/Tandim-v1.5.20-mac-x64.zip",
+      "sha256": "a7789e424255a81803ccd978d89228ddc922c0fd0eaffc7a3f92d4f82f5ae8d1",
+      "bytes": 189732167
     },
     "linux-x64": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.19/Tandim-v1.5.19-linux-x64.zip",
-      "sha256": "ada017f570d25c8bc9a8b4586adff7e1de9ea290f0c53d912a3f2e6ce7ec78b2",
-      "bytes": 185269139
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.20/Tandim-v1.5.20-linux-x64.zip",
+      "sha256": "899996164d7c26df06c9959e5afdeb28fd792e491e95bf31e1dfc81bb67c6ec9",
+      "bytes": 185275600
     },
     "linux-arm64": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.19/Tandim-v1.5.19-linux-arm64.zip",
-      "sha256": "202522cc5c8105c74d9f0b494faf8f2d9becbc71781645d08c8f380d57098cac",
-      "bytes": 185042272
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.20/Tandim-v1.5.20-linux-arm64.zip",
+      "sha256": "11e057f4616c892c241a52f539fa517bae27d879b0c74dbfc461be1a652f546e",
+      "bytes": 185048769
     }
   }
 }
