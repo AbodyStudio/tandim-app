@@ -24,7 +24,7 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: "Version like 1.5.22, empty for the one in latest.json, or all"
+        description: "Type all to add a Release for every older version (each under its own number). Or one version, like 1.5.20. Empty: only the newest version."
         required: false
         default: ""
 
