@@ -1,0 +1,128 @@
+name: Release
+
+# Makes the GitHub Release for a Tandim version, with the six zips from
+# downloads/v<version>. tandim.app adds up the downloads of every Release file
+# to show "N downloads", and its buttons lead to the Release files.
+# Runs by itself when latest.json changes on main (a new version), or from
+# Actions > Release > Run workflow (leave the version empty for the one in
+# latest.json). A version that already has a public Release is left as it is.
+on:
+  push:
+    branches: [main]
+    paths: [latest.json]
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version, like 1.5.22 (empty: the one in latest.json)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Which version
+        id: v
+        env:
+          WANT: ${{ inputs.version }}
+        run: |
+          latest=$(jq -r .version latest.json)
+          v="${WANT:-$latest}"
+          [[ "$v" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "::error::Not a version: $v"; exit 1; }
+          [ -d "downloads/v$v" ] || { echo "::error::downloads/v$v is not in this repository."; exit 1; }
+          echo "version=$v" >> "$GITHUB_OUTPUT"
+          [ "$v" = "$latest" ] && echo "latest=true" >> "$GITHUB_OUTPUT" || echo "latest=false" >> "$GITHUB_OUTPUT"
+
+      - name: Already released?
+        id: state
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: v${{ steps.v.outputs.version }}
+        run: |
+          state=$(gh release view "$TAG" -R "$GITHUB_REPOSITORY" --json isDraft --jq .isDraft 2>/dev/null || true)
+          echo "state=$state" >> "$GITHUB_OUTPUT"
+          if [ "$state" = false ]; then echo "$TAG is public already: nothing to do."; fi
+
+      # Only this version's zips, not every version's.
+      - name: Get the zips
+        if: steps.state.outputs.state != 'false'
+        env:
+          V: ${{ steps.v.outputs.version }}
+        run: |
+          git lfs install --local
+          git lfs pull --include "downloads/v$V/*"
+          shopt -s nullglob
+          files=("downloads/v$V"/Tandim-v"$V"-*.zip)
+          [ "${#files[@]}" -eq 6 ] || { echo "::error::Expected 6 zips in downloads/v$V, found ${#files[@]}."; exit 1; }
+          for f in "${files[@]}"; do
+            size=$(stat -c %s "$f")
+            [ "$size" -gt 10000000 ] || { echo "::error::$f is not a real zip ($size bytes)."; exit 1; }
+            echo "$f  $size bytes"
+          done
+
+      # For the version in latest.json, every zip must match its SHA-256 there.
+      - name: Check the zips
+        if: steps.state.outputs.state != 'false' && steps.v.outputs.latest == 'true'
+        env:
+          V: ${{ steps.v.outputs.version }}
+        run: |
+          jq -r '.files[] | "\(.sha256)  downloads/v'"$V"'/\(.url | split("/") | last)"' latest.json > sums.txt
+          cat sums.txt
+          sha256sum --check --strict sums.txt
+
+      - name: Release notes
+        if: steps.state.outputs.state != 'false'
+        env:
+          V: ${{ steps.v.outputs.version }}
+          LATEST: ${{ steps.v.outputs.latest }}
+        run: |
+          {
+            if [ "$LATEST" = true ]; then
+              printf '**%s.**\n\n%s\n\n' "$(jq -r '.headline.en' latest.json)" "$(jq -r '.notes.en' latest.json)"
+            fi
+            printf 'Tandim updates itself: on 1.5.6 or newer, Miro offers new versions by itself.\n\n'
+            printf '| File | For |\n|---|---|\n'
+            printf '| Tandim-v%s-win-x64-setup.zip | Windows 10 and 11, installer (recommended) |\n' "$V"
+            printf '| Tandim-v%s-win-x64-portable.zip | Windows, no install |\n' "$V"
+            printf '| Tandim-v%s-mac-arm64.zip | macOS 13 or later, Apple silicon |\n' "$V"
+            printf '| Tandim-v%s-mac-x64.zip | macOS 13 or later, Intel |\n' "$V"
+            printf '| Tandim-v%s-linux-x64.zip | Ubuntu 22.04 or later, Intel and AMD |\n' "$V"
+            printf '| Tandim-v%s-linux-arm64.zip | Ubuntu 22.04 or later, ARM |\n\n' "$V"
+            printf 'SHA-256 of each file is in the [README](https://github.com/%s#readme). Free to use, by AbodyStudio Limited, https://abodystudio.com/\n' "$GITHUB_REPOSITORY"
+          } > notes.md
+          cat notes.md
+
+      # A draft first, so nobody sees a Release with half of its files.
+      - name: Make the Release
+        if: steps.state.outputs.state != 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          V: ${{ steps.v.outputs.version }}
+          TAG: v${{ steps.v.outputs.version }}
+          STATE: ${{ steps.state.outputs.state }}
+          LATEST: ${{ steps.v.outputs.latest }}
+        run: |
+          if [ -z "$STATE" ]; then
+            gh release create "$TAG" -R "$GITHUB_REPOSITORY" --draft --target main \
+              --title "Tandim $V" --notes-file notes.md
+          fi
+          gh release upload "$TAG" "downloads/v$V"/Tandim-v"$V"-*.zip -R "$GITHUB_REPOSITORY" --clobber
+          gh release edit "$TAG" -R "$GITHUB_REPOSITORY" --notes-file notes.md --draft=false --latest="$LATEST"
+          gh release view "$TAG" -R "$GITHUB_REPOSITORY" --json url,assets --jq '"\(.url)\n" + ([.assets[] | "\(.name)  \(.size)"] | join("\n"))'
