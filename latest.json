@@ -1,48 +1,48 @@
 {
   "name": "Tandim",
-  "version": "1.5.21",
+  "version": "1.5.22",
   "released": "2026-12-27",
   "page": "https://tandim.app/",
   "headline": {
-    "en": "Miro answers sooner, and types web addresses only in a new tab",
-    "fr": "Miro répond plus vite, et tape les adresses web seulement dans un nouvel onglet",
-    "ar": "يجيب Miro أسرع، ويكتب عناوين المواقع في علامة تبويب جديدة فقط"
+    "en": "A natural voice for Miro, if you want it, and close Tandim by voice",
+    "fr": "Une voix naturelle pour Miro, si vous le voulez, et fermez Tandim à la voix",
+    "ar": "صوت طبيعي لـ Miro إن أردت، وإغلاق Tandim بالصوت"
   },
   "notes": {
-    "en": "Answers come sooner: the brain starts while you are still talking, so your words go to a brain that is already running. \"Do you hear me?\" and \"are you there?\" get an answer at once, in English, French and Arabic. A web address is typed only into the empty address bar of a new tab, never over the address of a page that is open, and the bar is checked before Enter: a wrong address is typed again, or the page is opened directly.",
-    "fr": "Les réponses arrivent plus vite : le cerveau démarre pendant que vous parlez encore, vos mots vont donc à un cerveau déjà prêt. « Tu m'entends ? » et « tu es là ? » reçoivent une réponse tout de suite, en anglais, en français et en arabe. Une adresse web est tapée seulement dans la barre d'adresse vide d'un nouvel onglet, jamais par-dessus l'adresse d'une page ouverte, et la barre est vérifiée avant Entrée : une adresse fausse est retapée, ou la page est ouverte directement.",
-    "ar": "تصل الأجوبة أسرع: يبدأ العقل وأنت ما زلت تتكلم، فتذهب كلماتك إلى عقل جاهز. «واش كتسمعني؟» و«هل أنت هنا؟» تحصل على جواب فوري، بالإنجليزية والفرنسية والعربية. يُكتب عنوان الموقع فقط في شريط العناوين الفارغ لعلامة تبويب جديدة، ولا يُكتب أبدا فوق عنوان صفحة مفتوحة، ويُفحص الشريط قبل الضغط على Enter: يُعاد كتابة العنوان الخاطئ، أو تُفتح الصفحة مباشرة."
+    "en": "Natural voice (optional): in Settings > Shortcuts and voice, give Miro a clearer, more human voice made on your computer with no internet, in English, French or Arabic. It is off at first and not inside Tandim, so Tandim stays light: turning it on downloads about 108 MB once. \"Hang up\" or \"turn off your microphone\" turns Miro's ears off, and \"Miro, shut down\" or \"close Tandim\" closes Tandim.",
+    "fr": "Voix naturelle (au choix) : dans Réglages > Raccourcis et voix, donnez à Miro une voix plus claire et plus humaine, faite sur votre ordinateur sans internet, en anglais, en français ou en arabe. Elle est désactivée au départ et n'est pas dans Tandim, qui reste donc léger : l'activer télécharge environ 108 Mo une seule fois. « Raccroche » ou « coupe le micro » coupe les oreilles de Miro, et « Miro, éteins-toi » ou « ferme Tandim » ferme Tandim.",
+    "ar": "صوت طبيعي (اختياري): في الإعدادات > الاختصارات والصوت، امنح Miro صوتا أوضح وأقرب إلى الإنسان، يُصنع على حاسوبك بلا إنترنت، بالإنجليزية أو الفرنسية أو العربية. هو مطفأ في البداية وليس داخل Tandim، فيبقى Tandim خفيفا: تشغيله ينزّل نحو 108 ميغابايت مرة واحدة. «سد الميكرو» يطفئ أذني Miro، و«ميرو، طفي راسك» أو «سد التطبيق» يغلق Tandim."
   },
   "files": {
     "win-x64-setup": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.21/Tandim-v1.5.21-win-x64-setup.zip",
-      "sha256": "a536d3a40ef8e736b8a5ea63034f0892c90c88a4a841e8b2662736b0e276acce",
-      "bytes": 174587953
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.22/Tandim-v1.5.22-win-x64-setup.zip",
+      "sha256": "3188b6b32af123e1a28ad2d77abeb5e5b6473d16cd36cd746114a29027babea8",
+      "bytes": 174658351
     },
     "win-x64-portable": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.21/Tandim-v1.5.21-win-x64-portable.zip",
-      "sha256": "4e98e7992ef351ff38743be2e08d3dd73de2cbbf532bb5d18507dbf6419a6f99",
-      "bytes": 220819450
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.22/Tandim-v1.5.22-win-x64-portable.zip",
+      "sha256": "7bb503d093ec25cf6e84c04e8f3446008e565e1618bcebc668a6c0c7caa71d46",
+      "bytes": 220848563
     },
     "mac-arm64": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.21/Tandim-v1.5.21-mac-arm64.zip",
-      "sha256": "70bbd964a6efafb25e60d5a8ecd498029c0c8efa3f40661a714bcfb893d907dc",
-      "bytes": 182613452
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.22/Tandim-v1.5.22-mac-arm64.zip",
+      "sha256": "26517d719878c59260c2e208ab9b395baa9cedcd74076d7fc0c72b0e64cc5ead",
+      "bytes": 182642963
     },
     "mac-x64": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.21/Tandim-v1.5.21-mac-x64.zip",
-      "sha256": "101e70c5b75240da92bf5821a88a896f860b0c34b8e5dfada4c68239bcd4a3c0",
-      "bytes": 189735080
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.22/Tandim-v1.5.22-mac-x64.zip",
+      "sha256": "6cf4945fce77a182d2aca954ac20fe12e6a24e6f3144c3fe8885a51b2fb275b8",
+      "bytes": 189764551
     },
     "linux-x64": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.21/Tandim-v1.5.21-linux-x64.zip",
-      "sha256": "3662fd4008ff008230f96a90f0fe2a8f5fc0e1efdb306b00fe808c01ded33def",
-      "bytes": 185278548
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.22/Tandim-v1.5.22-linux-x64.zip",
+      "sha256": "fe9cfca137b8958f9152414f6e4bfabca78f96311bb4aeee077a199ac3f857a1",
+      "bytes": 185307780
     },
     "linux-arm64": {
-      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.21/Tandim-v1.5.21-linux-arm64.zip",
-      "sha256": "1e2c46fa47fee91fee462728f0f9428f03586b38109a909077fdf6ea467db572",
-      "bytes": 185051684
+      "url": "https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.22/Tandim-v1.5.22-linux-arm64.zip",
+      "sha256": "8515e94ac92e37a8a3776b698c618072d9ddee69ca8edf4359d20a241ed7e6fd",
+      "bytes": 185080932
     }
   }
 }

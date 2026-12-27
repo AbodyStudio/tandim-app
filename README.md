@@ -7,7 +7,7 @@
 <p align="center"><b>The free desktop agent that works in plain sight.</b><br>For Windows, Mac and Linux. Arabic and Moroccan Darija supported.</p>
 
 <p align="center">
-  <a href="downloads/v1.5.21"><img alt="Version 1.5.21" src="https://img.shields.io/badge/version-1.5.21-2F5BEA"></a>
+  <a href="downloads/v1.5.22"><img alt="Version 1.5.22" src="https://img.shields.io/badge/version-1.5.22-2F5BEA"></a>
   <img alt="Windows, Mac and Linux" src="https://img.shields.io/badge/Windows%20%7C%20Mac%20%7C%20Linux-free-2F5BEA">
   <a href="https://www.paypal.com/paypalme/abodystudio"><img alt="Donate with PayPal" src="https://img.shields.io/badge/Donate-PayPal-0070E0?logo=paypal&logoColor=white"></a>
 </p>
@@ -22,29 +22,29 @@ Website: https://tandim.app/
 
 ## Download
 
-Version 1.5.21, released 27 December 2026. Free, with no account and no ads.
+Version 1.5.22, released 27 December 2026. Free, with no account and no ads.
 
 | System | File | Size |
 |---|---|---|
-| Windows 10 (2004 or later) and 11, 64-bit: installer (recommended) | [Tandim-v1.5.21-win-x64-setup.zip](https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.21/Tandim-v1.5.21-win-x64-setup.zip) | 167 MB |
-| Windows, no install (portable) | [Tandim-v1.5.21-win-x64-portable.zip](https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.21/Tandim-v1.5.21-win-x64-portable.zip) | 211 MB |
-| macOS 13 or later, Apple silicon (M1 and newer) | [Tandim-v1.5.21-mac-arm64.zip](https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.21/Tandim-v1.5.21-mac-arm64.zip) | 174 MB |
-| macOS 13 or later, Intel | [Tandim-v1.5.21-mac-x64.zip](https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.21/Tandim-v1.5.21-mac-x64.zip) | 181 MB |
-| Linux: Ubuntu 22.04 or later, Intel and AMD (also an Intel Mac running Ubuntu) | [Tandim-v1.5.21-linux-x64.zip](https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.21/Tandim-v1.5.21-linux-x64.zip) | 177 MB |
-| Linux: Ubuntu 22.04 or later, ARM (also an Apple silicon Mac running Ubuntu) | [Tandim-v1.5.21-linux-arm64.zip](https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.21/Tandim-v1.5.21-linux-arm64.zip) | 176 MB |
+| Windows 10 (2004 or later) and 11, 64-bit: installer (recommended) | [Tandim-v1.5.22-win-x64-setup.zip](https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.22/Tandim-v1.5.22-win-x64-setup.zip) | 167 MB |
+| Windows, no install (portable) | [Tandim-v1.5.22-win-x64-portable.zip](https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.22/Tandim-v1.5.22-win-x64-portable.zip) | 211 MB |
+| macOS 13 or later, Apple silicon (M1 and newer) | [Tandim-v1.5.22-mac-arm64.zip](https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.22/Tandim-v1.5.22-mac-arm64.zip) | 174 MB |
+| macOS 13 or later, Intel | [Tandim-v1.5.22-mac-x64.zip](https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.22/Tandim-v1.5.22-mac-x64.zip) | 181 MB |
+| Linux: Ubuntu 22.04 or later, Intel and AMD (also an Intel Mac running Ubuntu) | [Tandim-v1.5.22-linux-x64.zip](https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.22/Tandim-v1.5.22-linux-x64.zip) | 177 MB |
+| Linux: Ubuntu 22.04 or later, ARM (also an Apple silicon Mac running Ubuntu) | [Tandim-v1.5.22-linux-arm64.zip](https://github.com/AbodyStudio/tandim-app/raw/main/downloads/v1.5.22/Tandim-v1.5.22-linux-arm64.zip) | 177 MB |
 
-The files are in the [`downloads/v1.5.21`](downloads/v1.5.21) folder. SHA-256 of each file:
+The files are in the [`downloads/v1.5.22`](downloads/v1.5.22) folder. SHA-256 of each file:
 
 ```
-a536d3a40ef8e736b8a5ea63034f0892c90c88a4a841e8b2662736b0e276acce  Tandim-v1.5.21-win-x64-setup.zip
-4e98e7992ef351ff38743be2e08d3dd73de2cbbf532bb5d18507dbf6419a6f99  Tandim-v1.5.21-win-x64-portable.zip
-70bbd964a6efafb25e60d5a8ecd498029c0c8efa3f40661a714bcfb893d907dc  Tandim-v1.5.21-mac-arm64.zip
-101e70c5b75240da92bf5821a88a896f860b0c34b8e5dfada4c68239bcd4a3c0  Tandim-v1.5.21-mac-x64.zip
-3662fd4008ff008230f96a90f0fe2a8f5fc0e1efdb306b00fe808c01ded33def  Tandim-v1.5.21-linux-x64.zip
-1e2c46fa47fee91fee462728f0f9428f03586b38109a909077fdf6ea467db572  Tandim-v1.5.21-linux-arm64.zip
+3188b6b32af123e1a28ad2d77abeb5e5b6473d16cd36cd746114a29027babea8  Tandim-v1.5.22-win-x64-setup.zip
+7bb503d093ec25cf6e84c04e8f3446008e565e1618bcebc668a6c0c7caa71d46  Tandim-v1.5.22-win-x64-portable.zip
+26517d719878c59260c2e208ab9b395baa9cedcd74076d7fc0c72b0e64cc5ead  Tandim-v1.5.22-mac-arm64.zip
+6cf4945fce77a182d2aca954ac20fe12e6a24e6f3144c3fe8885a51b2fb275b8  Tandim-v1.5.22-mac-x64.zip
+fe9cfca137b8958f9152414f6e4bfabca78f96311bb4aeee077a199ac3f857a1  Tandim-v1.5.22-linux-x64.zip
+8515e94ac92e37a8a3776b698c618072d9ddee69ca8edf4359d20a241ed7e6fd  Tandim-v1.5.22-linux-arm64.zip
 ```
 
-New in 1.5.21: **Answers come sooner.** The brain starts while you are still talking (when Miro hears its name, or you pause, or you talk over it), so your words go to a brain that is already running. "Do you hear me?" and "are you there?" get an answer at once, in English, French and Arabic. **Web addresses** are typed only into the empty address bar of a new tab, never over the address of a page that is open; the bar is checked before Enter, and a wrong address is typed again, or the page is opened directly.
+New in 1.5.22: **A natural voice for Miro, if you want it.** In Settings > Shortcuts and voice, turn on Natural voice for a clearer, more human voice, made on your computer with no internet, in English, French or Arabic. It is off at first and none of it is inside Tandim, so Tandim stays light: turning it on downloads the voice engine (45 MB) and the voice for your language (63 MB) once. **Close Tandim by voice:** "Miro, shut down" or "close Tandim" closes it, and "hang up" or "turn off your microphone" turns Miro's ears off.
 
 From 1.5.18: **Answer Miro out loud.** When Miro asks you something with choices ("What should I do with the email?"), just say one: "send it", "keep it as a draft", "the second one", in English, French or Arabic. No click and no "Hi Miro" needed.
 
@@ -62,7 +62,7 @@ From 1.5.9 and 1.5.10: the jumping cheer is only for a finished mission or a lon
 
 Also since 1.5.8: Miro opens apps from the taskbar or Dock and types web searches in your browser where you can see it; after "Hi Miro" it keeps listening for your next request; you can answer its questions out loud ("yes, always allow Spotify"); and its question cards no longer freeze.
 
-Tandim updates itself: on 1.5.6 or newer, Miro offers 1.5.21 by itself. Coming from 1.5.5 or older? Download 1.5.21 once: on Windows run the new Setup (it installs over the old one and keeps your settings); on a Mac replace Tandim in Applications. Older versions stay in [`downloads/v1.5.20`](downloads/v1.5.20), [`downloads/v1.5.19`](downloads/v1.5.19), [`downloads/v1.5.18`](downloads/v1.5.18), [`downloads/v1.5.17`](downloads/v1.5.17), [`downloads/v1.5.16`](downloads/v1.5.16), [`downloads/v1.5.15`](downloads/v1.5.15) and [`downloads/v1.5.14`](downloads/v1.5.14) (Windows, Mac and Linux), and for Windows and Mac only [`downloads/v1.5.13`](downloads/v1.5.13), [`downloads/v1.5.12`](downloads/v1.5.12), [`downloads/v1.5.11`](downloads/v1.5.11), [`downloads/v1.5.10`](downloads/v1.5.10), [`downloads/v1.5.9`](downloads/v1.5.9), [`downloads/v1.5.8`](downloads/v1.5.8), [`downloads/v1.5.7`](downloads/v1.5.7) and [`downloads/v1.5.6`](downloads/v1.5.6).
+Tandim updates itself: on 1.5.6 or newer, Miro offers 1.5.22 by itself. Coming from 1.5.5 or older? Download 1.5.22 once: on Windows run the new Setup (it installs over the old one and keeps your settings); on a Mac replace Tandim in Applications. Older versions stay in [`downloads/v1.5.21`](downloads/v1.5.21), [`downloads/v1.5.20`](downloads/v1.5.20), [`downloads/v1.5.19`](downloads/v1.5.19), [`downloads/v1.5.18`](downloads/v1.5.18), [`downloads/v1.5.17`](downloads/v1.5.17), [`downloads/v1.5.16`](downloads/v1.5.16), [`downloads/v1.5.15`](downloads/v1.5.15) and [`downloads/v1.5.14`](downloads/v1.5.14) (Windows, Mac and Linux), and for Windows and Mac only [`downloads/v1.5.13`](downloads/v1.5.13), [`downloads/v1.5.12`](downloads/v1.5.12), [`downloads/v1.5.11`](downloads/v1.5.11), [`downloads/v1.5.10`](downloads/v1.5.10), [`downloads/v1.5.9`](downloads/v1.5.9), [`downloads/v1.5.8`](downloads/v1.5.8), [`downloads/v1.5.7`](downloads/v1.5.7) and [`downloads/v1.5.6`](downloads/v1.5.6).
 
 ### The first time you open it
 
